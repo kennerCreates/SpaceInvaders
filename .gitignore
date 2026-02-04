@@ -1,0 +1,21 @@
+# Godot 4+
+.import/
+.export/
+.cache/
+.editor/
+.godot/
+
+# Mono / C#
+.mono/
+*.csproj
+*.sln
+*.user
+*.userprefs
+
+# Builds
+build/
+bin/
+
+# OS junk
+.DS_Store
+Thumbs.db
